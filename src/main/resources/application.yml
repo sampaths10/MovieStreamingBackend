@@ -1,0 +1,12 @@
+spring:
+  cassandra:
+    contact-points: cassandra
+    port: 9042
+    keyspace-name: my_keyspace
+    schema-action: create-if-not-exists
+
+minio:
+  url: http://localhost:9000
+  access-key: sam
+  secret-key: password123
+  bucket-name: movies
